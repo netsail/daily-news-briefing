@@ -1,36 +1,36 @@
-# 每日重点简报｜2026-12-12
+# 每日重点简报｜2026-12-13
 
-## 01 GPT-6.3 Astra正式发布
-核心事实：OpenAI于12月11日发布GPT-6.3 Astra，逐步向符合条件的ChatGPT Work、Codex用户开放，API支持音视频理解，持续推理测试功能允许单轮任务最长24小时。
-影响：AI编程从即时问答向长时间自主执行发展，但仍需人工验收。
-机会判断：用真实代码仓库验证跨文件修改、测试通过率、任务成本和回滚能力，探索长任务研发服务。
-来源及配图：[OpenAI官方更新](https://openai.com/index/gpt-6-astra/)；[API更新日志](https://developers.openai.com/api/docs/changelog?mw_entry=2026-08-26-4788b40d7e7f18b2)
+## 01 DeepSeek Harness 全球公开预览
+核心事实：DeepSeek 官网确认开源 Harness 已全球公开预览，支持办公、编程、研究及可组合插件；12月12日发布 v0.3.0-rc.1，增加代码审阅页面。
+影响：国产 AI 竞争从模型延伸到任务执行框架，企业可探索自主集成。
+机会判断：先验证中文办公、代码审阅、权限隔离和插件兼容性，候选版本不宜直接用于关键生产流程。
+来源及配图：[官网](https://www.deepseek.com/harness/en/)；[版本记录](https://github.com/DeepSeek-ai/DeepSeek-Harness/releases)
 
-## 02 DeepSeek被曝筹划2500亿美元估值IPO
-核心事实：路透社12月10日援引知情人士称，DeepSeek考虑以约2500亿美元估值在上海上市，拟于2027年2月初提交材料，尚未最终确定或获得公司确认。
-影响：国产模型商业化与资本市场定价将受到更多关注。
-机会判断：跟踪正式招股文件、付费收入、推理成本及国产算力适配，不将目标估值视为实际成交价值。
-来源及配图：[路透社](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)
+## 02 GitHub Copilot 推出独立决策模型
+核心事实：12月12日 GitHub 宣布决策模型公开预览，SDK 单次可针对共享上下文提出最多32个结构化问题，支持分类、路由、评分及概率输出。
+影响：Agent 可将简单判断与复杂推理解耦，潜在降低延迟和成本。
+机会判断：验证 Bug 分类、工单分派和质量门禁辅助判断，比较准确率、成本和人工复核率。
+来源及配图：[GitHub 官方更新](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/)
 
-## 03 炬芯科技与艾聆科技深化端侧AI合作
-核心事实：格隆汇12月12日报道，双方围绕低功耗芯片及便携录音、可穿戴记忆设备、随身智能助手深化合作。尚未取得企业原始公告。
-影响：个人AI硬件竞争延伸至低功耗、音频采集和设备协同。
-机会判断：研究设备管理、录音整理、隐私授权和端云同步服务，等待实际订单验证。
-来源及配图：[格隆汇](https://tw.tradingview.com/news/gelonghui%3Ac75ded2d9acdf%3A0/)
+## 03 三星缩小 HBM 市场份额差距
+核心事实：韩联社12月13日援引 Counterpoint 数据，第三季度按收入计 SK 海力士占44%、三星35%、美光21%；三星与海力士差距从去年同期33个百分点缩至9个百分点。
+影响：高带宽内存供应竞争加剧，客户选择可能增加。
+机会判断：跟踪 HBM4 认证、良率、订单和利润率，不能仅凭份额判断股价。
+来源及配图：[韩联社](https://m-en.yna.co.kr/view/AEN20261213001500320?section=economy-finance%2Feconomy)；[朝鲜商业](https://biz.chosun.com/en/en-it/2026/12/13/EPCFXNT5JFGB5DGHEB2UUBGEHE/)
 
-## 04 Google发布两款语音转录模型
-核心事实：Google于12月10日发布Gemini Transcribe Live 1和Gemini Transcribe 1，实时版支持88种语言，批处理版支持最长8小时录音，两款均支持最多1000个自定义术语。
-影响：专业术语识别和长录音处理有望改善会议、客服及字幕生产效率。
-机会判断：验证行业会议纪要、视频字幕及客服质检服务，衡量识别错误率、人工修订成本和隐私合规。
-来源及配图：[Google官方公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/)
+## 04 G20 将讨论前沿 AI 安全
+核心事实：卫报12月13日报道，澳大利亚总理计划在 G20 期间与主要 AI 企业负责人会面，要求 AI 帮助防御网络攻击；加拿大也拟推动国际风险合作。尚非已达成的监管协议。
+影响：企业 AI 采购可能更加重视安全、审计及人工控制。
+机会判断：研究 Agent 权限审计、敏感操作审批及安全评测服务，先验证客户合规需求。
+来源及配图：[卫报](https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant)；[CASRAI](https://casrai.org/news/carney-g20-miami-frontier-ai-risk-cooperation-2026)
 
-## 05 美股科技股反弹但全周仍下跌
-核心事实：路透社12月11日收盘报道，道指跌0.31%，标普500涨0.28%，纳指涨1.09%，主要指数全周仍下跌，芯片股收复部分前一日跌幅。
-影响：短期反弹不代表AI投资回报担忧已经消失。
-机会判断：跟踪企业现金流、资本开支和真实订单，区分技术进步与估值合理性。
-来源及配图：[路透社](https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/)
+## 05 美银策略师警示防御股拥挤风险
+核心事实：格隆汇12月13日转述美银 Flow Show 周报，策略师称包含苹果、沃尔玛等九只股票的等权组合自10月初上涨19%，同期标普500下跌9%，警示经济硬着陆情景下的拥挤交易风险。未取得原始研报。
+影响：防御属性不等于估值安全，机构集中持仓可能放大波动。
+机会判断：跟踪盈利预期、估值、资金流与信用风险，不把策略师观点视为确定预测。
+来源及配图：[格隆汇](https://tw.tradingview.com/news/gelonghui%3A2d7e64111acdf%3A0/)
 
 ## 今日创业方向
-行业录音转录与自动化交付：先实现录音上传、术语词库、字幕与纪要导出、人工复核，找真实客户验证付费意愿和单位成本，再考虑长任务Agent集成。
+轻量级 AI 工单分派与质量检查插件：先接入一个工单系统，自动分类、建议负责人、识别需升级处理的事项，保留人工确认。用100条历史工单验证准确率、节省时间和单次成本，再测试付费意愿。
 
-说明：本期覆盖12月10日至12日，周六A股休市。DeepSeek上市计划为媒体消息，端侧合作尚未核实企业原始公告。图片仅链接来源页面，不转载版权不明图片。我不是金融顾问。
+说明：本期以12月12日至13日新增消息为主，周日 A 股、美股休市。HBM 数据及美银观点来自媒体转述，未取得原始报告。图片仅链接来源页面，不转载版权不明图片。我不是金融顾问。
